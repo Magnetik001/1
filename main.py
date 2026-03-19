@@ -53,25 +53,16 @@ def promotion_image():
         href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta1/dist/css/bootstrap.min.css"
         integrity="sha384-giJF6kkoqNQ00vy+HMDP7azOuL0xtbfIcaT9wjKHr8RbDVddVHyTfAAsrekwKmP1"
         crossorigin="anonymous">
+        <link rel="stylesheet" href="/static/css/style.css">
     </head>
     <body>
-        <h1> <font color="red">Жди нас, Марс!</font> </h1>
+        <h1>Жди нас, Марс!</h1>
         <img src="static/images/Mars.png" alt="Марс">
-                <p style="background-color: #d3d3d3;">
-            Человечество вырастает из детства.
-        </p>
-                <p style="background-color: #c8e6c9;">
-            Человечеству мала одна планета.
-        </p>
-                <p style="background-color: #d3d3d3;">
-            Мы сделаем обитаемыми безжизненные пока планеты.
-        </p>
-                <p style="background-color: #fff9c4;">
-            И начнем с Марса!
-        </p>
-                <p style="background-color: #f8bbd0;">
-            Присоединяйся!
-        </p>
+        <p style="background-color: #d3d3d3;">Человечество вырастает из детства.</p>
+        <p style="background-color: #c8e6c9;">Человечеству мала одна планета.</p>
+        <p style="background-color: #d3d3d3;">Мы сделаем обитаемыми безжизненные пока планеты.</p>
+        <p style="background-color: #fff9c4;">И начнем с Марса!</p>
+        <p style="background-color: #f8bbd0;">Присоединяйся!</p>
     </body>
     </html>
     """
